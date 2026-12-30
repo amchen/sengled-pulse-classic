@@ -61,6 +61,7 @@ object PulseService {
             lower.contains("sengled") ||
             lower.contains("c01") ||
             lower.contains("br30") ||
+            lower.contains("solo") ||
             lower.contains("speaker") ||
             lower.contains("bulb")
     }
